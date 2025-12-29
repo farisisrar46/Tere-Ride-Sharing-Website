@@ -1,0 +1,128 @@
+body {
+  font-family: "Poppins", sans-serif;
+  color: #000;
+}
+
+.navbar-brand .logo-img {
+  height: 40px;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #333 !important;
+}
+
+h1 {
+  font-size: 3.5rem;
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.hero-section p {
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+.btn-dark {
+  background-color: #000;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+/* How it works specific styles */
+.work-point img {
+  width: 50px;
+  height: 50px;
+}
+
+.center-circle {
+  width: 300px;
+  height: 300px;
+      background-color: #11a14b; 
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background-color: #ddd;
+  border-radius: 50%;
+}
+
+.dot.active {
+  background-color: #11a14b;
+}
+
+.benefits-section {
+  background-color: #fcfcfc;
+}
+
+.benefit-card {
+  border-radius: 20px !important;
+  border: none;
+  transition: transform 0.3s ease;
+}
+
+.benefit-card:hover {
+  transform: translateY(-5px);
+}
+
+.benefit-number {
+  line-height: 1;
+}
+
+.benefit-card {
+    border-radius: 15px !important;
+    border: none;
+    margin-bottom: 30px;
+}
+
+footer h6 {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+footer p {
+    line-height: 1.4;
+}
+
+footer hr {
+    opacity: 0.1;
+}
+
+.text-success {
+    color: #67C38C !important;
+    font-weight: 500;
+}
+
+footer .btn-dark {
+    min-width: 160px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+@media (max-width: 768px) {
+  .center-circle {
+    width: 200px;
+    height: 200px;
+  }
+  .benefit-card {
+    text-align: center !important;
+  }
+  .benefit-card .text-start {
+    text-align: center !important;
+  }
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+}
